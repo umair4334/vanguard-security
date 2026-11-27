@@ -82,4 +82,4 @@ Code in this repository was drafted with AI assistance from Claude (Anthropic). 
 
 ## Disclaimer
 
-Vanguard is a concept company created for university coursework. The service tiers and contact details are illustrative.
+Vanguard is a concept company created for university coursework.  The service tiers and contact details are illustrative.
